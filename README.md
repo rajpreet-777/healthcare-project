@@ -1,2 +1,3 @@
 # healthcare-project
-medical related project.
+Medical related project.
+Author- Rajpreet Kaur
